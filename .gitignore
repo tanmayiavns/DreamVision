@@ -1,0 +1,6 @@
+venv/
+node_modules/
+AIPIPELINE/data/
+AIPIPELINE/models/
+__pycache__/
+*.pkl
